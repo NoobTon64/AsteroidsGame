@@ -6,7 +6,7 @@ class Bullet extends Floater
     myXspeed = theShip.getmyXspeed();
     myYspeed = theShip.getmyYspeed();
     myPointDirection = theShip.getPointDirection();
-    myColor = color(255, 0, 0);
+    myColor = color(0, 0, 255);
     accelerate(6.0);
   }
 
